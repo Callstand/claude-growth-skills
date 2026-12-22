@@ -55,6 +55,7 @@ Each run costs $0.50 from prepaid Callstand credits; new accounts get free credi
 ## More skills
 
 - [Claude Career Skills](https://github.com/callstand/claude-career-skills): résumé checks, cover letters, salary negotiation, LinkedIn headlines and more.
+- [Claude YouTube Skills](https://github.com/callstand/claude-youtube-skills): video ideas, titles and thumbnails, scripts and free short-video hooks.
 - [Best Claude Skills (Curated)](https://github.com/callstand/best-claude-skills): a curated list of open-source and Callstand skills for marketing, career, YouTube, business, design, writing and more.
 
 ## License
