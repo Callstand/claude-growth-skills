@@ -1,0 +1,40 @@
+{
+  "name": "callstand-growth-skills",
+  "owner": {
+    "name": "Callstand",
+    "url": "https://callstand.com"
+  },
+  "metadata": {
+    "description": "Marketing and growth skills for Claude Code that call Callstand: B2B marketing plans, sales and follow-up emails, brand voice guides and newsletters."
+  },
+  "plugins": [
+    {
+      "name": "callstand-growth",
+      "source": "./",
+      "description": "Marketing connector skills that run on Callstand: plan B2B marketing, write sales and follow-up emails, build a brand voice guide, or write a newsletter issue from your real facts.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Callstand"
+      },
+      "homepage": "https://github.com/callstand/claude-growth-skills",
+      "license": "MIT",
+      "keywords": [
+        "claude-skills",
+        "marketing",
+        "cold-email",
+        "email-templates",
+        "brand-voice",
+        "newsletter",
+        "seo",
+        "callstand"
+      ],
+      "strict": false,
+      "skills": [
+        "./skills/marketing-pro",
+        "./skills/email-templates",
+        "./skills/brand-voice-guide",
+        "./skills/newsletter-template"
+      ]
+    }
+  ]
+}
