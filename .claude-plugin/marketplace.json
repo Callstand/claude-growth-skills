@@ -5,14 +5,14 @@
     "url": "https://callstand.com"
   },
   "metadata": {
-    "description": "Marketing and growth skills for Claude Code that call Callstand: B2B marketing plans, sales and follow-up emails, brand voice guides, newsletters, press releases and Instagram captions."
+    "description": "Marketing and growth skills for Claude Code that call Callstand: B2B marketing plans, sales and follow-up emails, brand voice guides, newsletters, press releases, Instagram captions, customer case studies and llms.txt files."
   },
   "plugins": [
     {
       "name": "callstand-growth",
       "source": "./",
-      "description": "Marketing connector skills that run on Callstand: plan B2B marketing, write sales and follow-up emails, build a brand voice guide, write a newsletter issue, a press release or Instagram captions from your real facts.",
-      "version": "0.2.0",
+      "description": "Marketing connector skills that run on Callstand: plan B2B marketing, write sales and follow-up emails, build a brand voice guide, write a newsletter issue, a press release, Instagram captions, a customer case study or an llms.txt file from your real facts.",
+      "version": "0.3.0",
       "author": {
         "name": "Callstand"
       },
@@ -28,7 +28,9 @@
         "seo",
         "callstand",
         "press-release",
-        "instagram-captions"
+        "instagram-captions",
+        "case-study",
+        "llms-txt"
       ],
       "strict": false,
       "skills": [
@@ -37,7 +39,9 @@
         "./skills/brand-voice-guide",
         "./skills/newsletter-template",
         "./skills/press-release-template",
-        "./skills/instagram-captions"
+        "./skills/instagram-captions",
+        "./skills/case-study-template",
+        "./skills/llms-txt-generator"
       ]
     }
   ]

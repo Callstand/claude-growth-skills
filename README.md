@@ -1,6 +1,6 @@
 # Claude Growth Skills
 
-Claude skills (agent skills in the `SKILL.md` format) for marketing and growth: B2B marketing plans, sales and follow-up emails, brand voice guides, newsletters, press releases and Instagram captions. They work in Claude Code as a plugin, and in Claude and ChatGPT through the Callstand connector.
+Claude skills (agent skills in the `SKILL.md` format) for marketing and growth: B2B marketing plans, sales and follow-up emails, brand voice guides, newsletters, press releases, Instagram captions, customer case studies and llms.txt files. They work in Claude Code as a plugin, and in Claude and ChatGPT through the Callstand connector.
 
 These are **connector skills**: each `SKILL.md` tells your AI what to ask you and which Callstand call to make, and the expert work runs on [Callstand](https://callstand.com/?utm_source=github&utm_campaign=claude-growth-skills), paid per use. The skill files here are MIT-licensed.
 
@@ -14,6 +14,8 @@ These are **connector skills**: each `SKILL.md` tells your AI what to ask you an
 | [newsletter-template](skills/newsletter-template/) | Writes your next newsletter issue from your real updates, plans a format and ideas, or reviews an issue you wrote. | Callstand ($0.50 per run) | [Newsletter Writer](https://callstand.com/skills/newsletter-template?utm_source=github&utm_campaign=claude-growth-skills) |
 | [press-release-template](skills/press-release-template/) | Checks you have real news, finds the angle, and writes a one-page release plus the pitch email, or reviews the release you wrote. | Callstand ($0.50 per run) | [Press Release Writer](https://callstand.com/skills/press-release-template?utm_source=github&utm_campaign=claude-growth-skills) |
 | [instagram-captions](skills/instagram-captions/) | Writes three captions for one post in your voice, with a first line that works before the "more" cut, one call to action and a few specific hashtags, or reviews yours. | Callstand ($0.50 per run) | [Instagram Captions](https://callstand.com/skills/instagram-captions?utm_source=github&utm_campaign=claude-growth-skills) |
+| [case-study-template](skills/case-study-template/) | Turns customer interview notes or a call transcript into a case study with result-first headlines, a results box and real quotes, writes the interview questions, or reviews your case study. | Callstand ($0.50 per run) | [Case Study Writer](https://callstand.com/skills/case-study-template?utm_source=github&utm_campaign=claude-growth-skills) |
+| [llms-txt-generator](skills/llms-txt-generator/) | Writes or fixes your site's llms.txt in the current format: the pages an AI agent needs, one factual line per link, only your real URLs. | Callstand ($0.50 per run) | [llms.txt Generator](https://callstand.com/skills/llms-txt-generator?utm_source=github&utm_campaign=claude-growth-skills) |
 
 Each folder has a `SKILL.md`, a README with a before/after example, and `examples/` with real outputs (fictional people and companies).
 
